@@ -34,7 +34,3 @@ job-autofill-extension/
 2. Refresh the page
 3. Click the extension icon
 4. Click Autofill Form
-
-## Author
-Smital Ghode
-Frontend Development
